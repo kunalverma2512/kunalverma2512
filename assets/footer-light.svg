@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 72" width="100%" role="img" aria-label="Closing note from Kunal Verma">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="71" rx="10" fill="#faf9f6" stroke="#e3e0d8" />
+  <circle cx="24" cy="36" r="3" fill="#b66820" />
+  <text x="38" y="40" class="sans" font-size="13.5" fill="#2d333b">Thanks for reading this far — if you're building something thoughtful, I'd love to talk.</text>
+  <text x="828" y="40" text-anchor="end" class="mono" font-size="11" letter-spacing="0.8" fill="#7a828e">kunalverma2512 · 2026</text>
+</svg>

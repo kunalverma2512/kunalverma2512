@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 236" width="100%" role="img" aria-label="Kunal Verma — 4th Year Integrated M.Tech in Mathematics and Computing at IIT (ISM) Dhanbad">
+  <defs>
+    <pattern id="dot-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ddd9cf" opacity="0.85" />
+    </pattern>
+    <radialGradient id="constellation-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b66820" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#16a34a" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#faf9f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b66820" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#b66820" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#e3e0d8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      .status-dot, .node-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 3s ease-in-out infinite;
+      }
+      .node-pulse-delay {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 3s ease-in-out 1.4s infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .status-dot, .node-pulse, .node-pulse-delay { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="0.5" y="0.5" width="859" height="235" rx="12" fill="#faf9f6" stroke="#e3e0d8" />
+  <rect x="1" y="1" width="858" height="234" rx="11.5" fill="url(#dot-grid-light)" opacity="0.55" />
+
+  <!-- Corner Registration Marks -->
+  <path d="M 16 12 L 16 20 M 12 16 L 20 16" stroke="#c8c3b8" stroke-width="1" />
+  <path d="M 844 12 L 844 20 M 840 16 L 848 16" stroke="#c8c3b8" stroke-width="1" />
+  <path d="M 16 216 L 16 224 M 12 220 L 20 220" stroke="#c8c3b8" stroke-width="1" />
+  <path d="M 844 216 L 844 224 M 840 220 L 848 220" stroke="#c8c3b8" stroke-width="1" />
+
+  <!-- Left Content Area (x=36..560) -->
+  <!-- Status Pill -->
+  <g transform="translate(36, 26)">
+    <rect x="0" y="0" width="430" height="24" rx="12" fill="#f1efe9" stroke="#dfdacf" />
+    <circle cx="14" cy="12" r="3.5" fill="#16a34a" class="status-dot" />
+    <text x="26" y="15.5" class="mono" font-size="10.5" letter-spacing="0.8" fill="#3b424d">IIT (ISM) DHANBAD · 4TH YEAR · INTEGRATED M.TECH (M&amp;C)</text>
+  </g>
+
+  <!-- Title & Accent Rule -->
+  <text x="36" y="96" class="sans" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#181a1f">Kunal Verma</text>
+  <rect x="36" y="109" width="210" height="2" rx="1" fill="url(#accent-line-light)" />
+
+  <!-- Positive 2-Line Subtitle -->
+  <text x="36" y="136" class="sans" font-size="14.5" fill="#4b535e">Building reliable backend systems, retrieval pipelines,</text>
+  <text x="36" y="157" class="sans" font-size="14.5" fill="#4b535e">and machine learning models designed for real-world use.</text>
+
+  <!-- 3 Inline Highlight Pills -->
+  <g transform="translate(36, 182)">
+    <rect x="0" y="0" width="136" height="26" rx="6" fill="#f1efe9" stroke="#ded9ce" />
+    <circle cx="13" cy="13" r="2.5" fill="#b66820" />
+    <text x="23" y="17" class="mono" font-size="11" fill="#181a1f">SIH 2025 Winner</text>
+
+    <rect x="148" y="0" width="138" height="26" rx="6" fill="#f1efe9" stroke="#ded9ce" />
+    <circle cx="161" cy="13" r="2.5" fill="#16a34a" />
+    <text x="171" y="17" class="mono" font-size="11" fill="#181a1f">GSSoC'26 Mentor</text>
+
+    <rect x="298" y="0" width="152" height="26" rx="6" fill="#f1efe9" stroke="#ded9ce" />
+    <circle cx="311" cy="13" r="2.5" fill="#6b7280" />
+    <text x="321" y="17" class="mono" font-size="11" fill="#181a1f">LeetCode Top 15%</text>
+  </g>
+
+  <!-- Subtle Vertical Divider -->
+  <line x1="572" y1="28" x2="572" y2="208" stroke="#eae7e0" stroke-width="1" />
+
+  <!-- Right Constellation / Latent-Space Graph Artwork (center ~705, 112) -->
+  <g>
+    <circle cx="705" cy="112" r="96" fill="url(#constellation-glow-light)" />
+    <!-- Concentric Coordinate Rings -->
+    <circle cx="705" cy="112" r="78" fill="none" stroke="#e3dfd6" stroke-width="1" stroke-dasharray="3 4" />
+    <circle cx="705" cy="112" r="52" fill="none" stroke="#d9d4c9" stroke-width="1" />
+    <circle cx="705" cy="112" r="24" fill="none" stroke="#cbc5b8" stroke-width="1" />
+    <!-- Crosshair Axes -->
+    <line x1="615" y1="112" x2="795" y2="112" stroke="#e8e4dc" stroke-width="1" />
+    <line x1="705" y1="26" x2="705" y2="194" stroke="#e8e4dc" stroke-width="1" />
+
+    <!-- Graph Edges -->
+    <g stroke="#b8b2a6" stroke-width="1.15" opacity="0.9">
+      <line x1="636" y1="74" x2="682" y2="54" />
+      <line x1="682" y1="54" x2="742" y2="62" />
+      <line x1="742" y1="62" x2="778" y2="96" />
+      <line x1="636" y1="74" x2="664" y2="120" />
+      <line x1="664" y1="120" x2="705" y2="112" />
+      <line x1="682" y1="54" x2="705" y2="112" />
+      <line x1="742" y1="62" x2="705" y2="112" />
+      <line x1="705" y1="112" x2="754" y2="144" />
+      <line x1="705" y1="112" x2="686" y2="164" />
+      <line x1="664" y1="120" x2="686" y2="164" />
+      <line x1="686" y1="164" x2="754" y2="144" />
+      <line x1="754" y1="144" x2="778" y2="96" />
+      <line x1="624" y1="146" x2="664" y2="120" />
+      <line x1="624" y1="146" x2="686" y2="164" />
+    </g>
+
+    <!-- Highlighted Path Edges -->
+    <g stroke="#b66820" stroke-width="1.4" opacity="0.72">
+      <line x1="636" y1="74" x2="705" y2="112" />
+      <line x1="705" y1="112" x2="778" y2="96" />
+      <line x1="705" y1="112" x2="754" y2="144" />
+    </g>
+
+    <!-- Outer Slate Nodes -->
+    <circle cx="682" cy="54" r="3.5" fill="#faf9f6" stroke="#858c96" stroke-width="1.4" />
+    <circle cx="742" cy="62" r="4" fill="#faf9f6" stroke="#6c737d" stroke-width="1.4" />
+    <circle cx="664" cy="120" r="3.5" fill="#faf9f6" stroke="#6c737d" stroke-width="1.4" />
+    <circle cx="624" cy="146" r="3" fill="#faf9f6" stroke="#9aa0a8" stroke-width="1.2" />
+    <circle cx="686" cy="164" r="3.8" fill="#faf9f6" stroke="#858c96" stroke-width="1.4" />
+
+    <!-- Anchor & Accent Nodes -->
+    <circle cx="636" cy="74" r="5" fill="#f1efe9" stroke="#16a34a" stroke-width="1.5" />
+    <circle cx="636" cy="74" r="2.2" fill="#16a34a" class="node-pulse-delay" />
+
+    <circle cx="778" cy="96" r="4.5" fill="#f1efe9" stroke="#b66820" stroke-width="1.5" />
+    <circle cx="754" cy="144" r="4.5" fill="#f1efe9" stroke="#b66820" stroke-width="1.5" />
+
+    <!-- Center Focal Node -->
+    <circle cx="705" cy="112" r="9" fill="#b66820" opacity="0.16" class="node-pulse" />
+    <circle cx="705" cy="112" r="5.5" fill="#faf9f6" stroke="#b66820" stroke-width="1.8" />
+    <circle cx="705" cy="112" r="2.2" fill="#181a1f" />
+
+    <!-- Coordinate Caption -->
+    <text x="824" y="212" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1" fill="#8b929c">23.81° N · 86.44° E</text>
+  </g>
+</svg>
