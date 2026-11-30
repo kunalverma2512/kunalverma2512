@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="Kunal Verma — 4th Year Integrated M.Tech in Mathematics and Computing at IIT (ISM) Dhanbad" width="100%" />
+    <img src="./assets/hero-dark.svg" alt="Kunal Verma — AI Systems, Machine Learning and Full-Stack Engineer" width="100%" />
   </picture>
 </div>
 
@@ -17,10 +17,31 @@
 
 Hi, I'm **Kunal Verma** — a fourth-year student pursuing an **Integrated M.Tech in Mathematics and Computing** at **IIT (ISM) Dhanbad** (`2023 – 2028`).
 
-I enjoy building across the intersection of backend engineering, retrieval systems, and applied machine learning. Studying Mathematics and Computing has shaped how I approach software: I like tracing why a pipeline behaves the way it does, measuring latency and model behavior carefully, and turning prototypes into clean systems that people can rely on.
+My work spans **Machine Learning, Deep Learning, Agentic AI Systems, and Full-Stack Engineering**. Studying Mathematics and Computing shaped how I think about software: whether I am designing bounded tool-calling agents with deterministic verification, tuning clinical and computer vision models, or building hybrid vector and full-text retrieval services, I enjoy understanding the math beneath a system and carrying it all the way into reliable production code.
 
 > [!NOTE]
-> **Looking to connect?** I'm open to **Software Engineering** and **Applied ML / AI Engineering** roles, internships, and thoughtful engineering collaborations. The quickest way to reach me is [kunalvermah8@gmail.com](mailto:kunalvermah8@gmail.com) or [LinkedIn](https://www.linkedin.com/in/kunalverma-596a76287).
+> **Looking to connect?** I'm open to **AI / ML Engineering**, **Agentic AI & Systems**, and **Backend / Full-Stack Software Engineering** roles, internships, and thoughtful collaborations. Reach me directly at [kunalvermah8@gmail.com](mailto:kunalvermah8@gmail.com) or [LinkedIn](https://www.linkedin.com/in/kunalverma-596a76287).
+
+---
+
+## What I Build
+
+<table width="100%">
+  <tr>
+    <td width="33.3%" valign="top">
+      <h4>Agentic &amp; LLM Systems</h4>
+      <p>Bounded multi-step tool-calling loops, deterministic state machines (<code>LangGraph</code>), adversarial critic &amp; verbatim citation verification, hybrid search (vector + BM25/<code>FTS5</code>), and cost/reproducibility guardrails.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>Machine Learning &amp; Vision</h4>
+      <p>End-to-end tabular ML and deep learning pipelines — zero-leakage trajectory splits, class-imbalance handling, probability and threshold calibration, <code>Grad-CAM</code> attribution audits, and out-of-distribution safety checks.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>Backend &amp; Full-Stack</h4>
+      <p>Low-latency <code>FastAPI</code> and <code>Express</code> services, concurrent DB/vector querying, SSE streaming, multi-layer rate limiting, responsive <code>React</code> interfaces, containerization, and multi-stage CI/CD pipelines.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -63,20 +84,30 @@ I enjoy building across the intersection of backend engineering, retrieval syste
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="Technical stack across Languages, AI and ML, Backend, Web, Databases, and DevOps" width="100%" />
+    <img src="./assets/stack-dark.svg" alt="Technical stack across AI, ML and Agentic Systems, Languages and Backend, and Frontend, Databases and DevOps" width="100%" />
   </picture>
 </div>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b>AI, ML &amp; Retrieval Ecosystem</b><br/>
-      <code>XGBoost</code> &middot; <code>SentenceTransformers</code> &middot; <code>RAG</code> &middot; <code>Grad-CAM</code> &middot; <code>Torchvision</code> &middot; <code>Pandas</code>
+      <b>Core AI &amp; ML Areas</b><br/>
+      <code>Machine Learning</code> &middot; <code>Deep Learning</code> &middot; <code>LLMs</code> &middot; <code>Agentic Workflows &amp; Tool Calling</code> &middot; <code>RAG Pipelines</code> &middot; <code>Hybrid Search (Vector + BM25/FTS5)</code> &middot; <code>Computer Vision</code> &middot; <code>Explainable AI (Grad-CAM)</code> &middot; <code>Evaluation &amp; Calibration</code>
     </td>
     <td width="50%" valign="top">
-      <b>APIs, Tooling &amp; Coursework</b><br/>
-      <code>SQL</code> &middot; <code>HTML5</code> &middot; <code>CSS3</code> &middot; <code>REST APIs</code> &middot; <code>Pydantic</code> &middot; <code>JWT</code> &middot; <code>Alembic</code> &middot; <code>Pytest</code> &middot; <code>Postman</code> &middot; <code>Render</code><br/>
-      <i>Coursework:</i> DSA, OOP, Operating Systems, DBMS, Linear Algebra
+      <b>AI / ML Frameworks &amp; Libraries</b><br/>
+      <code>PyTorch</code> &middot; <code>Torchvision</code> &middot; <code>Scikit-Learn</code> &middot; <code>XGBoost</code> &middot; <code>HuggingFace</code> &middot; <code>LangGraph</code> &middot; <code>SentenceTransformers</code> &middot; <code>Gemini API</code> &middot; <code>Qdrant</code> &middot; <code>ADASYN</code> &middot; <code>RFE</code> &middot; <code>Pandas</code> &middot; <code>Streamlit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Languages, Backend &amp; Databases</b><br/>
+      <code>Python</code> &middot; <code>C++</code> &middot; <code>JavaScript</code> &middot; <code>SQL</code> &middot; <code>FastAPI</code> &middot; <code>Node.js</code> &middot; <code>Express.js</code> &middot; <code>REST APIs</code> &middot; <code>SSE Streaming</code> &middot; <code>Pydantic</code> &middot; <code>JWT</code> &middot; <code>Alembic</code> &middot; <code>PostgreSQL (Neon)</code> &middot; <code>MongoDB</code> &middot; <code>MySQL</code> &middot; <code>SQLite (FTS5)</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>Frontend, DevOps &amp; Coursework</b><br/>
+      <code>React.js</code> &middot; <code>TailwindCSS</code> &middot; <code>Vite</code> &middot; <code>Framer Motion</code> &middot; <code>HTML5</code> &middot; <code>CSS3</code> &middot; <code>Docker</code> &middot; <code>Git</code> &middot; <code>GitHub Actions (CI/CD)</code> &middot; <code>Pytest</code> &middot; <code>Postman</code> &middot; <code>Vercel</code> &middot; <code>Render</code><br/>
+      <i>Coursework:</i> Data Structures &amp; Algorithms, Object-Oriented Programming, Operating Systems, DBMS, Linear Algebra
     </td>
   </tr>
 </table>

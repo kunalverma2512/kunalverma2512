@@ -59,8 +59,8 @@
   <rect x="36" y="109" width="210" height="2" rx="1" fill="url(#accent-line-light)" />
 
   <!-- Positive 2-Line Subtitle -->
-  <text x="36" y="136" class="sans" font-size="14.5" fill="#4b535e">Building reliable backend systems, retrieval pipelines,</text>
-  <text x="36" y="157" class="sans" font-size="14.5" fill="#4b535e">and machine learning models designed for real-world use.</text>
+  <text x="36" y="136" class="sans" font-size="14" fill="#4b535e">AI Systems, Machine Learning &amp; Full-Stack Engineer — building</text>
+  <text x="36" y="157" class="sans" font-size="14" fill="#4b535e">agentic workflows, deep learning models, and production backends.</text>
 
   <!-- 3 Inline Highlight Pills -->
   <g transform="translate(36, 182)">
