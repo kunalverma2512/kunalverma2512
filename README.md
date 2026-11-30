@@ -59,35 +59,23 @@ I enjoy building across the intersection of backend engineering, retrieval syste
 
 ## Tech Stack & Foundations
 
-<p align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,js,pytorch,sklearn,postgres,mongodb,mysql&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,js,pytorch,sklearn,postgres,mongodb,mysql&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,cpp,js,pytorch,sklearn,postgres,mongodb,mysql&theme=dark" alt="Languages, ML and Databases: Python, C++, JavaScript, PyTorch, Scikit-Learn, PostgreSQL, MongoDB, MySQL" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Technical stack across Languages, AI and ML, Backend, Web, Databases, and DevOps" width="100%" />
   </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,tailwind,vite,html,css&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,tailwind,vite,html,css&theme=light" />
-    <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,tailwind,vite,html,css&theme=dark" alt="Backend and Frontend: FastAPI, Node.js, Express, React, TailwindCSS, Vite, HTML5, CSS3" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,vercel&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,vercel&theme=light" />
-    <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,vercel&theme=dark" alt="DevOps and Tooling: Docker, Git, GitHub, GitHub Actions, Postman, Vercel" />
-  </picture>
-</p>
+</div>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <b>AI, ML &amp; Retrieval Ecosystem</b><br/>
-      <code>XGBoost</code> &middot; <code>HuggingFace</code> &middot; <code>LangGraph</code> &middot; <code>RAG</code> &middot; <code>SentenceTransformers</code> &middot; <code>Gemini API</code> &middot; <code>Qdrant</code> &middot; <code>Grad-CAM</code> &middot; <code>Torchvision</code> &middot; <code>Streamlit</code>
+      <code>XGBoost</code> &middot; <code>SentenceTransformers</code> &middot; <code>RAG</code> &middot; <code>Grad-CAM</code> &middot; <code>Torchvision</code> &middot; <code>Pandas</code>
     </td>
     <td width="50%" valign="top">
       <b>APIs, Tooling &amp; Coursework</b><br/>
-      <code>SQL</code> &middot; <code>REST APIs</code> &middot; <code>Pydantic</code> &middot; <code>JWT</code> &middot; <code>Alembic</code> &middot; <code>Framer Motion</code> &middot; <code>Pytest</code> &middot; <code>Render</code><br/>
+      <code>SQL</code> &middot; <code>HTML5</code> &middot; <code>CSS3</code> &middot; <code>REST APIs</code> &middot; <code>Pydantic</code> &middot; <code>JWT</code> &middot; <code>Alembic</code> &middot; <code>Pytest</code> &middot; <code>Postman</code> &middot; <code>Render</code><br/>
       <i>Coursework:</i> DSA, OOP, Operating Systems, DBMS, Linear Algebra
     </td>
   </tr>
