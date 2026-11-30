@@ -59,8 +59,8 @@
   <rect x="36" y="109" width="210" height="2" rx="1" fill="url(#accent-line-dark)" />
 
   <!-- Positive 2-Line Subtitle -->
-  <text x="36" y="136" class="sans" font-size="14" fill="#a8b4c4">AI Systems, Machine Learning &amp; Full-Stack Engineer — building</text>
-  <text x="36" y="157" class="sans" font-size="14" fill="#a8b4c4">agentic workflows, deep learning models, and production backends.</text>
+  <text x="36" y="136" class="sans" font-size="14" fill="#a8b4c4">Designing agentic AI systems, deep learning models,</text>
+  <text x="36" y="157" class="sans" font-size="14" fill="#a8b4c4">and production backends built to hold up in the real world.</text>
 
   <!-- 3 Inline Highlight Pills -->
   <g transform="translate(36, 182)">
@@ -135,7 +135,7 @@
     <circle cx="705" cy="112" r="5.5" fill="#10151c" stroke="#df9b54" stroke-width="1.8" />
     <circle cx="705" cy="112" r="2.2" fill="#eef2f6" />
 
-    <!-- Coordinate Caption -->
-    <text x="824" y="212" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1" fill="#5e6d80">23.81° N · 86.44° E</text>
+    <!-- Discipline Caption -->
+    <text x="705" y="212" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#6d7c90">AI · ML · SYSTEMS</text>
   </g>
 </svg>

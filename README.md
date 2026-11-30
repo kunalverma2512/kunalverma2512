@@ -1,14 +1,14 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="Kunal Verma — AI Systems, Machine Learning and Full-Stack Engineer" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner-dark.svg" alt="Kunal Verma — AI Systems, Machine Learning and Full-Stack Engineer" width="100%" />
   </picture>
 </div>
 
 <p align="center">
   <a href="mailto:kunalvermah8@gmail.com"><img src="https://img.shields.io/badge/kunalvermah8%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email kunalvermah8@gmail.com" /></a>
-  <a href="https://www.linkedin.com/in/kunalverma-596a76287"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kunalverma-596a76287"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTE5IDNINWEyIDIgMCAwIDAtMiAydjE0YTIgMiAwIDAgMCAyIDJoMTRhMiAyIDAgMCAwIDItMlY1YTIgMiAwIDAgMC0yLTJ6TTguMyAxOC41SDUuNVY5LjhIMi4zdi4wMWgzLjJ2OC43ek02LjkgOC42YTEuNiAxLjYgMCAxIDEgMC0zLjIgMS42IDEuNiAwIDAgMSAwIDMuMnptMTEuNiA5LjloLTIuOHYtNC42YzAtMS4xLS40LTEuOS0xLjUtMS45LS44IDAtMS4zLjUtMS41IDEuMS0uMS4yLS4xLjUtLjEuOHY0LjZIOS44VjlhMSAxIDAgMCAxIDAgMGgyLjd2MS4yYy40LS42IDEuMS0xLjUgMi42LTEuNSAxLjkgMCAzLjQgMS4yIDMuNCAzLjl2NS45eiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
   <a href="https://kunal-verma.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/kunalverma2512"><img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
@@ -82,9 +82,9 @@ My work spans **Machine Learning, Deep Learning, Agentic AI Systems, and Full-St
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="Technical stack across AI, ML and Agentic Systems, Languages and Backend, and Frontend, Databases and DevOps" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img src="./assets/tech-stack-dark.svg" alt="Technical stack across AI, ML and Agentic Systems, Languages and Backend, and Frontend, Databases and DevOps" width="100%" />
   </picture>
 </div>
 
